@@ -32,6 +32,9 @@ spec:
   - name: {{ .name }}
     service: {{ .service }}
     port: {{ .port }}
+    {{- if .useClusterIP }}
+    use-cluster-ip: true
+    {{- end }}
     {{- if .loadBalancingMethod }}
     lb-method: {{ .loadBalancingMethod }}
     {{- end }}

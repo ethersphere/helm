@@ -82,7 +82,7 @@ spec:
           git clone {{ .Values.gitCloneUrl }} src &&
           cd src &&
           {{- if .Values.gitBranch }}
-          git checkout {{ .Values.gitBranch }}
+          git checkout {{ .Values.gitBranch }} &&
           {{- end }}
           {{ .Values.buildScript | nindent 10}}
           mkdir -p /usr/share/nginx/html &&
