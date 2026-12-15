@@ -1,4 +1,7 @@
-* @ethersphere/devops @gacevicljubisa @darkobas2 @crtahlin
+# Default owners
+*             @darkobas2 @gacevicljubisa @acud
 
-# Workflows, release configuration and packaging
-/.github/ @ethersphere/release-reviewers
+# CI, release and build files: release reviewers or this repo's owners
+/.github/     @ethersphere/release-reviewers @darkobas2 @gacevicljubisa @acud
+/CODEOWNERS   @ethersphere/release-reviewers @darkobas2 @gacevicljubisa @acud
+Dockerfile*   @ethersphere/release-reviewers @darkobas2 @gacevicljubisa @acud
