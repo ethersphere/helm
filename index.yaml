@@ -4394,6 +4394,29 @@ entries:
     version: 0.1.1
   beeport-ui:
   - apiVersion: v2
+    created: "2026-12-16T10:14:13.287694201Z"
+    dependencies:
+    - name: common
+      repository: file://charts/common
+      version: 0.7.0
+    description: Chart to build and deploy beeport-ui
+    digest: 646899aa79787951a911c6833d22b5d1cf973bbd86659c60b987280bded8369d
+    home: https://www.ethswarm.org
+    icon: https://docs.ethswarm.org/img/swarm-logo-2.svg
+    keywords:
+    - blockchain
+    - swarm
+    maintainers:
+    - email: darkobas@ethswarm.org
+      name: darkobas
+    name: beeport-ui
+    sources:
+    - https://github.com/ethersphere/beeport
+    type: application
+    urls:
+    - https://github.com/ethersphere/helm/releases/download/beeport-ui-0.77.0/beeport-ui-0.77.0.tgz
+    version: 0.77.0
+  - apiVersion: v2
     created: "2026-03-06T18:22:43.234556903Z"
     dependencies:
     - name: common
@@ -5975,4 +5998,4 @@ entries:
     urls:
     - https://github.com/ethersphere/helm/releases/download/tokenexporter-0.1.0/tokenexporter-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-13T08:27:49.365088739Z"
+generated: "2026-12-16T10:14:13.287949036Z"
